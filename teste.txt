@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Guia para instalar o Streamlit PWA no iPhone</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(145deg, #f5f7fa 0%, #e4e8ec 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 32px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12), 0 8px 16px rgba(0,0,0,0.06);
+      max-width: 400px;
+      width: 100%;
+      padding: 32px 24px;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #64748b;
+      text-align: center;
+      margin-bottom: 28px;
+      line-height: 1.4;
+    }
+    .step {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 24px;
+      background: #f8fafc;
+      border-radius: 20px;
+      padding: 16px;
+      border-left: 4px solid #3b82f6;
+      transition: background 0.2s;
+    }
+    .step:hover {
+      background: #eef2ff;
+    }
+    .step-number {
+      background: #3b82f6;
+      color: white;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      margin-right: 16px;
+      flex-shrink: 0;
+    }
+    .step-content {
+      flex: 1;
+    }
+    .step-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .step-description {
+      font-size: 14px;
+      color: #334155;
+      line-height: 1.5;
+    }
+    .step-description .icon {
+      display: inline-block;
+      font-size: 20px;
+      margin: 0 2px;
+    }
+    .step-description .highlight {
+      background: #dbeafe;
+      padding: 2px 8px;
+      border-radius: 8px;
+      font-weight: 500;
+      color: #1e40af;
+    }
+    .final-note {
+      text-align: center;
+      margin-top: 12px;
+      padding: 12px;
+      background: #ecfdf5;
+      border-radius: 16px;
+      border: 1px solid #a7f3d0;
+    }
+    .final-note p {
+      font-size: 14px;
+      color: #065f46;
+      font-weight: 500;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .footer a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📱 Guia de Instalação</h1>
+    <p class="subtitle">Siga os passos abaixo para adicionar o <strong>Streamlit PWA</strong> à tela de início do seu iPhone.</p>
+
+    <!-- Passo 1 -->
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <div class="step-title">Abra o Safari</div>
+        <div class="step-description">
+          Toque no ícone do <span class="icon">🌐</span> <strong>Safari</strong> na tela inicial ou na dock.<br>
+          Acesse o endereço do Streamlit PWA (ex.: <span class="highlight">seuapp.streamlit.app</span>).
+        </div>
+      </div>
+    </div>
+
+    <!-- Passo 2 -->
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <div class="step-title">Toque no Botão Compartilhar</div>
+        <div class="step-description">
+          Na barra inferior do Safari, toque no ícone <span class="icon">📤</span> (quadrado com seta para cima).<br>
+          Ele fica no centro da barra de ferramentas.
+        </div>
+      </div>
+    </div>
+
+    <!-- Passo 3 -->
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <div class="step-title">Adicionar à Tela de Início</div>
+        <div class="step-description">
+          Role a lista de ações para baixo e toque em <span class="highlight">"Adicionar à Tela de Início"</span> <span class="icon">🏠</span>.<br>
+          É a opção com o ícone de um sinal de mais dentro de uma casa.
+        </div>
+      </div>
+    </div>
+
+    <!-- Passo 4 -->
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <div class="step-title">Toque em "Adicionar"</div>
+        <div class="step-description">
+          No canto superior direito, toque em <span class="highlight">"Adicionar"</span> (ou "Add") <span class="icon">✅</span>.<br>
+          Opcional: edite o nome do atalho antes de confirmar.
+        </div>
+      </div>
+    </div>
+
+    <div class="final-note">
+      <p>🎉 Pronto! O ícone do Streamlit PWA aparecerá na sua tela inicial como um aplicativo nativo.</p>
+    </div>
+
+    <div class="footer">
+      Feito com ❤️ para <strong>Diogo Rodrigues</strong>
+    </div>
+  </div>
+</body>
+</html>
